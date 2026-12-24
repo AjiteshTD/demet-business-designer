@@ -31,7 +31,7 @@ export default function Footer() {
   return (
     <footer className="border-t border-[#B78B50]/50 bg-[#17130F] px-5 text-[#FFFDF8] sm:px-10 lg:px-16">
       <div className="mx-auto max-w-[1320px]">
-        <div className="flex flex-col justify-between gap-7 border-b border-white/15 py-9 sm:flex-row sm:items-end sm:py-12">
+        <div className="border-b border-white/15 py-9 sm:py-12">
           <div>
             <p className="text-[9px] font-semibold uppercase tracking-[0.24em] text-[#D4AA6C]">
               Demét · Business designer
@@ -43,18 +43,6 @@ export default function Footer() {
               </span>
             </p>
           </div>
-          <Link
-            href="mailto:demet@designerprograms.com.au"
-            className="group inline-flex w-fit shrink-0 items-center gap-3 rounded-full bg-[#D4AA6C] py-2 pl-5 pr-2 text-[9px] font-semibold uppercase tracking-[0.16em] text-[#17130F] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#FFFDF8] hover:shadow-lg"
-          >
-            Start a conversation
-            <span
-              aria-hidden="true"
-              className="flex h-9 w-9 items-center justify-center rounded-full bg-[#17130F] text-sm text-white transition-transform duration-300 group-hover:rotate-45"
-            >
-              ↗
-            </span>
-          </Link>
         </div>
 
         <div className="grid gap-9 border-b border-white/15 py-9 sm:grid-cols-2 lg:grid-cols-[1.15fr_0.8fr_1fr_1.2fr] lg:gap-12 lg:py-11">

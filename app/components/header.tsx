@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useRef } from "react";
 
 const links = [
@@ -14,6 +15,7 @@ const links = [
 
 export default function Header() {
   const mobileMenuRef = useRef<HTMLDetailsElement>(null);
+  const isContactPage = usePathname().replace(/\/$/, "") === "/contact";
   const closeMobileMenu = () => {
     if (mobileMenuRef.current) {
       mobileMenuRef.current.open = false;
@@ -57,18 +59,20 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <Link
-            href="mailto:demet@designerprograms.com.au"
-            className="group hidden items-center gap-3 rounded-full bg-[#17130F] py-2 pl-5 pr-2 text-[8px] font-semibold uppercase tracking-[0.12em] text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#B78B50] hover:text-[#17130F] hover:shadow-lg xl:inline-flex"
-          >
-            Book a conversation
-            <span
-              aria-hidden="true"
-              className="flex h-8 w-8 items-center justify-center rounded-full bg-[#D4AA6C] text-sm text-[#17130F] transition-transform duration-300 group-hover:rotate-45"
+          {!isContactPage && (
+            <Link
+              href="mailto:demet@designerprograms.com.au"
+              className="group hidden items-center gap-3 rounded-full bg-[#17130F] py-2 pl-5 pr-2 text-[8px] font-semibold uppercase tracking-[0.12em] text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#B78B50] hover:text-[#17130F] hover:shadow-lg xl:inline-flex"
             >
-              ↗
-            </span>
-          </Link>
+              Book a conversation
+              <span
+                aria-hidden="true"
+                className="flex h-8 w-8 items-center justify-center rounded-full bg-[#D4AA6C] text-sm text-[#17130F] transition-transform duration-300 group-hover:rotate-45"
+              >
+                ↗
+              </span>
+            </Link>
+          )}
 
           <details ref={mobileMenuRef} className="relative xl:hidden">
             <summary
@@ -95,13 +99,15 @@ export default function Header() {
                   {link.label}
                 </Link>
               ))}
-              <Link
-                href="mailto:demet@designerprograms.com.au"
-                onClick={closeMobileMenu}
-                className="mx-2 mt-2 inline-flex items-center justify-center gap-3 rounded-full bg-[#17130F] px-4 py-3 text-[9px] font-semibold uppercase tracking-[0.15em] text-white transition-all duration-300 hover:bg-[#9A713B]"
-              >
-                Book a conversation <span aria-hidden="true">↗</span>
-              </Link>
+              {!isContactPage && (
+                <Link
+                  href="mailto:demet@designerprograms.com.au"
+                  onClick={closeMobileMenu}
+                  className="mx-2 mt-2 inline-flex items-center justify-center gap-3 rounded-full bg-[#17130F] px-4 py-3 text-[9px] font-semibold uppercase tracking-[0.15em] text-white transition-all duration-300 hover:bg-[#9A713B]"
+                >
+                  Book a conversation <span aria-hidden="true">↗</span>
+                </Link>
+              )}
             </nav>
           </details>
         </div>

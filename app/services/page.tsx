@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import SiteCta from "@/app/components/site-cta";
 
 export const metadata: Metadata = {
   title: "Services | Demét Business Designer",
@@ -277,37 +278,7 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section
-        id="contact"
-        className="bg-[#F2EEE5] px-5 py-14 sm:px-10 sm:py-20 lg:px-16 lg:py-24"
-      >
-        <div className="mx-auto flex max-w-[1320px] flex-col items-start justify-between gap-7 rounded-[2rem] border border-[#17130F]/5 bg-white/75 p-6 sm:flex-row sm:items-center sm:p-10">
-          <div className="max-w-[740px]">
-            <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#9A713B]">
-              Not sure where to start?
-            </p>
-            <h2 className="mt-3 font-serif text-[clamp(32px,5vw,56px)] leading-[1.05] tracking-[-0.04em]">
-              That&apos;s a good place to begin.
-            </h2>
-            <p className="mt-4 max-w-[560px] text-sm leading-7 text-[#17130F]/65">
-              Tell me what feels complicated. We can work out together what
-              support would be most useful.
-            </p>
-          </div>
-          <Link
-            href="mailto:demet@designerprograms.com.au"
-            className="group inline-flex shrink-0 items-center gap-3 rounded-full bg-[#17130F] py-2 pl-5 pr-2 text-xs font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#B78B50] hover:text-[#17130F] hover:shadow-lg"
-          >
-            Start a conversation
-            <span
-              aria-hidden="true"
-              className="flex h-9 w-9 items-center justify-center rounded-full bg-[#D4AA6C] text-sm text-[#17130F] transition-transform duration-300 group-hover:rotate-45"
-            >
-              ↗
-            </span>
-          </Link>
-        </div>
-      </section>
+      <SiteCta />
     </main>
   );
 }

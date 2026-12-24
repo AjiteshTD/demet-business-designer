@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import SiteCta from "@/app/components/site-cta";
 
 export const metadata: Metadata = {
   title: "About Demét | Business Designer",
@@ -275,64 +276,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="bg-[#F2EEE5] px-5 py-12 sm:px-10 sm:py-16 lg:px-16">
-        <div className="mx-auto flex max-w-[1320px] flex-col items-start justify-between gap-6 rounded-[2rem] border border-[#17130F]/5 bg-white/75 p-6 sm:flex-row sm:items-center sm:p-10">
-          <div className="max-w-[760px]">
-            <p className="text-[9px] font-semibold uppercase tracking-[0.22em] text-[#9A713B]">
-              The DARE method™
-            </p>
-            <p className="mt-3 font-serif text-3xl leading-tight sm:text-4xl">
-              Design a business that can carry your vision forward.
-            </p>
-          </div>
-          <Link
-            href="/#dare-method"
-            className="group inline-flex shrink-0 items-center gap-3 rounded-full bg-[#17130F] py-2 pl-5 pr-2 text-xs font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#B78B50] hover:text-[#17130F] hover:shadow-lg"
-          >
-            Discover DARE
-            <span
-              aria-hidden="true"
-              className="flex h-9 w-9 items-center justify-center rounded-full bg-[#D4AA6C] text-sm text-[#17130F] transition-transform duration-300 group-hover:rotate-45"
-            >
-              ↗
-            </span>
-          </Link>
-        </div>
-      </section>
-
-      <section
-        id="contact"
-        className="bg-[#17130F] px-5 py-16 text-center text-[#FFFDF8] sm:px-10 sm:py-24 lg:px-16"
-      >
-        <div className="mx-auto max-w-[900px]">
-          <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-4 py-2 text-[9px] font-semibold uppercase tracking-[0.2em] text-[#D4AA6C]">
-            <span aria-hidden="true">✦</span>
-            When you&apos;re ready
-          </p>
-          <h2 className="mt-5 font-serif text-[clamp(42px,7vw,78px)] leading-[1] tracking-[-0.05em]">
-            Let&apos;s find clarity
-            <span className="block italic text-[#D4AA6C]">
-              in what comes next.
-            </span>
-          </h2>
-          <p className="mx-auto mt-5 max-w-[560px] text-sm leading-7 text-white/65">
-            You don&apos;t need to have everything figured out before we talk.
-            We can start with what feels complicated.
-          </p>
-          <Link
-            href="mailto:demet@designerprograms.com.au"
-            className="group mt-8 inline-flex items-center gap-4 rounded-full bg-[#D4AA6C] py-2 pl-6 pr-2 text-xs font-semibold text-[#17130F] transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-xl"
-          >
-            Book a conversation
-            <span
-              aria-hidden="true"
-              className="flex h-10 w-10 items-center justify-center rounded-full bg-[#17130F] text-base text-white transition-transform duration-300 group-hover:rotate-45"
-            >
-              ↗
-            </span>
-          </Link>
-        </div>
-      </section>
+      <SiteCta />
     </main>
   );
 }
