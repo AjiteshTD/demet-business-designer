@@ -7,6 +7,7 @@ import { MotionConfig, motion, type Variants } from "framer-motion";
 const services = [
   {
     number: "01",
+    slug: "strategic-advisory",
     title: "Strategic advisory",
     description:
       "A clear-eyed partner to help you see what is happening, decide what matters and choose a confident next step.",
@@ -16,6 +17,7 @@ const services = [
   },
   {
     number: "02",
+    slug: "business-design",
     title: "Business design",
     description:
       "Bring people, processes, systems and customer experience together in a way that works for your business.",
@@ -25,6 +27,7 @@ const services = [
   },
   {
     number: "03",
+    slug: "operational-improvement",
     title: "Operational improvement",
     description:
       "Find the friction, simplify the work and make everyday operations easier to manage and sustain.",
@@ -34,6 +37,7 @@ const services = [
   },
   {
     number: "04",
+    slug: "transformation-implementation",
     title: "Transformation & implementation",
     description:
       "Turn a good plan into lasting change, with practical support from the first decision through to delivery.",
@@ -238,7 +242,10 @@ export default function Home() {
               </p>
             </div>
 
-            <div className="flex items-center gap-4 rounded-2xl border border-[#17130F]/5 bg-white/80 p-4 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+            <Link
+              href="/awards"
+              className="group flex items-center gap-4 rounded-2xl border border-[#17130F]/5 bg-white/80 p-4 transition-all duration-300 hover:-translate-y-1 hover:border-[#B78B50]/40 hover:shadow-lg"
+            >
               <Image
                 src="https://designerprograms.com.au/wp-content/uploads/2026/09/37-removebg-preview.png"
                 alt="2026 AusMumpreneur Bronze Overcoming the Odds Award"
@@ -255,7 +262,13 @@ export default function Home() {
                   AusMumpreneur Bronze · Overcoming the Odds
                 </p>
               </div>
-            </div>
+              <span
+                aria-hidden="true"
+                className="ml-auto flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#F2EEE5] text-sm text-[#9A713B] transition-all duration-300 group-hover:rotate-45 group-hover:bg-[#17130F] group-hover:text-white"
+              >
+                ↗
+              </span>
+            </Link>
           </div>
         </section>
 
@@ -387,7 +400,7 @@ export default function Home() {
                       {service.description}
                     </p>
                     <Link
-                      href="#contact"
+                      href={`/services#${service.slug}`}
                       aria-label={`Discuss ${service.title}`}
                       className="group/link mt-5 inline-flex w-fit items-center gap-3 rounded-full bg-[#F2EEE5] py-2 pl-4 pr-2 text-[9px] font-semibold uppercase tracking-[0.13em] text-[#17130F] transition-all duration-300 hover:bg-[#17130F] hover:text-white"
                     >

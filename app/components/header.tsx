@@ -4,11 +4,12 @@ import Link from "next/link";
 import { useRef } from "react";
 
 const links = [
-  { href: "#about", label: "About" },
-  { href: "#services", label: "How I help" },
-  { href: "#dare-method", label: "DARE method" },
-  { href: "#experience", label: "Experience" },
-  { href: "#contact", label: "Contact" },
+  { href: "/", label: "Home" },
+  { href: "/about", label: "About" },
+  { href: "/services", label: "Services" },
+  { href: "/awards", label: "Awards" },
+  { href: "/gallery", label: "Gallery" },
+  { href: "/contact", label: "Contact" },
 ];
 
 export default function Header() {
@@ -23,7 +24,7 @@ export default function Header() {
     <header className="sticky top-0 z-50 border-b border-[#17130F]/10 bg-[#F7F3EA]/95 backdrop-blur-md">
       <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-5 px-5 py-3 sm:px-10 lg:px-16">
         <Link
-          href="#home"
+          href="/"
           className="group flex shrink-0 items-center gap-3"
           aria-label="Demét Business Designer, home"
         >
@@ -42,13 +43,13 @@ export default function Header() {
 
         <nav
           aria-label="Main navigation"
-          className="hidden items-center gap-6 lg:flex lg:gap-8"
+          className="hidden items-center gap-2 xl:flex xl:gap-3 2xl:gap-5"
         >
           {links.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              className="rounded-full px-3 py-2 text-[9px] font-semibold uppercase tracking-[0.15em] text-[#17130F]/65 transition-all duration-300 hover:bg-white hover:text-[#9A713B]"
+              className="rounded-full px-3 py-2 text-[9px] font-semibold uppercase tracking-[0.12em] text-[#17130F]/65 transition-all duration-300 hover:bg-white hover:text-[#9A713B]"
             >
               {link.label}
             </Link>
@@ -58,7 +59,7 @@ export default function Header() {
         <div className="flex items-center gap-3">
           <Link
             href="mailto:demet@designerprograms.com.au"
-            className="group hidden items-center gap-3 rounded-full bg-[#17130F] py-2 pl-5 pr-2 text-[9px] font-semibold uppercase tracking-[0.15em] text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#B78B50] hover:text-[#17130F] hover:shadow-lg lg:inline-flex"
+            className="group hidden items-center gap-3 rounded-full bg-[#17130F] py-2 pl-5 pr-2 text-[8px] font-semibold uppercase tracking-[0.12em] text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#B78B50] hover:text-[#17130F] hover:shadow-lg xl:inline-flex"
           >
             Book a conversation
             <span
@@ -69,7 +70,7 @@ export default function Header() {
             </span>
           </Link>
 
-          <details ref={mobileMenuRef} className="relative lg:hidden">
+          <details ref={mobileMenuRef} className="relative xl:hidden">
             <summary
               aria-label="Toggle navigation menu"
               className="flex h-10 cursor-pointer list-none items-center gap-3 rounded-full border border-[#17130F]/20 bg-white/60 px-4 text-[9px] font-semibold uppercase tracking-[0.15em] transition-all duration-300 hover:bg-[#17130F] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9A713B]"
