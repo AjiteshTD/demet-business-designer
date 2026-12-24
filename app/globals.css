@@ -1,26 +1,285 @@
+/* Global Button Styles */
+
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Brand Colours */
+  --color-gold: #CA963C;
+  --color-dark: #17130F;
+  --color-cream: #FFFDF8;
+  --color-white: #FFFFFF;
+
+  /* Backgrounds */
+  --background: var(--color-cream);
+  --foreground: var(--color-dark);
+
+  /* Typography */
+  --font-heading: Georgia, "Times New Roman", serif;
+  --font-body: var(--font-geist-sans), Arial, sans-serif;
+
+  /* Buttons */
+  --button-bg: var(--color-gold);
+  --button-text: var(--color-dark);
+  --button-hover-bg: var(--color-dark);
+  --button-hover-text: var(--color-white);
+
+  /* Common Styles */
+  --button-radius: 999px;
+  --card-radius: 20px;
+  --section-padding: 100px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
 }
 
 body {
+  margin: 0;
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 30px;
+  background: var(--button-bg);
+  color: var(--button-text);
+  border-radius: var(--button-radius);
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: var(--button-hover-bg);
+  color: var(--button-hover-text);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 28px;
+  border: 1px solid var(--color-gold);
+  color: var(--color-dark);
+  border-radius: var(--button-radius);
+  transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+  background: var(--color-gold);
+  color: var(--color-dark);
+}
+
+.section-padding {
+  padding: var(--section-padding) 24px;
+}
+
+.section-title {
+  font-size: clamp(36px, 5vw, 62px);
+  line-height: 1.1;
+  font-weight: 600;
+  letter-spacing: -1.5px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 28px;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: var(--font-body);
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: var(--color-gold);
+  color: var(--color-dark);
+}
+
+.btn-primary:hover {
+  background: var(--color-dark);
+  color: var(--color-white);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--color-dark);
+  border-color: var(--color-gold);
+}
+
+.btn-secondary:hover {
+  background: var(--color-gold);
+}
+
+.btn-dark {
+  background: var(--color-dark);
+  color: var(--color-white);
+}
+
+.btn-dark:hover {
+  background: var(--color-gold);
+  color: var(--color-dark);
+}/* Global Button Styles */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 28px;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: var(--font-body);
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: var(--color-gold);
+  color: var(--color-dark);
+}
+
+.btn-primary:hover {
+  background: var(--color-dark);
+  color: var(--color-white);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--color-dark);
+  border-color: var(--color-gold);
+}
+
+.btn-secondary:hover {
+  background: var(--color-gold);
+}
+
+.btn-dark {
+  background: var(--color-dark);
+  color: var(--color-white);
+}
+
+.btn-dark:hover {
+  background: var(--color-gold);
+  color: var(--color-dark);
+}
+
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hero Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 1s ease-out both;
+}
+
+/* Image Hover */
+.image-hover {
+  transition: transform 0.7s ease;
+}
+
+.image-hover:hover {
+  transform: scale(1.04);
+}
+
+/* Selection */
+::selection {
+  background: var(--color-gold);
+  color: var(--color-dark);
+}
+
+/* Responsive Section Spacing */
+@media (max-width: 768px) {
+  :root {
+    --section-padding: 65px;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+summary {
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+.cta-parallax {
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+}
+
+.image-hover {
+  transition: transform 700ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.image-hover:hover {
+  transform: scale(1.035);
+}
+
+.float-slow {
+  animation: float-slow 7s ease-in-out infinite;
+}
+
+@keyframes float-slow {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .cta-parallax {
+    background-attachment: scroll;
+  }
+}
+
+@media (max-width: 768px) {
+  .cta-parallax {
+    background-attachment: scroll;
+  }
 }
