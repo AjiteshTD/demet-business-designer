@@ -40,7 +40,7 @@ export default function ContactPage() {
                 Email Demét
               </p>
               <a
-                className="mt-3 inline-block break-all font-serif text-xl text-white underline decoration-[#D4AA6C]/60 underline-offset-4 transition-colors hover:text-[#D4AA6C] sm:text-2xl"
+                className="mt-3 inline-block break-all font-serif text-xl text-white underline decoration-[#D4AA6C]/30 underline-offset-4 transition-colors hover:text-[#D4AA6C] sm:text-2xl"
                 href="mailto:demet@designerprograms.com.au"
               >
                 demet@designerprograms.com.au

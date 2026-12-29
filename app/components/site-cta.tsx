@@ -7,7 +7,7 @@ export default function SiteCta() {
     <section
       id="site-cta"
       aria-labelledby="site-cta-title"
-      className="cta-parallax relative isolate overflow-hidden px-5 py-12 text-white sm:px-10 sm:py-16 lg:px-16"
+      className="cta-parallax relative isolate overflow-hidden px-5 py-12 text-white sm:px-10 sm:py-10 lg:px-16"
       style={{
         backgroundImage:
           "url('https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=1600&q=85')",
@@ -31,7 +31,7 @@ export default function SiteCta() {
           </p>
           <h2
             id="site-cta-title"
-            className="mt-6 font-serif text-[clamp(42px,7vw,88px)] leading-[0.98] tracking-[-0.06em]"
+            className="mt-5 font-serif text-[clamp(42px,7vw,88px)] leading-[0.98] tracking-[-0.06em]"
           >
             Let&apos;s talk it
             <span className="block italic text-[#D4AA6C]">
@@ -63,7 +63,7 @@ export default function SiteCta() {
               demet@designerprograms.com.au
             </Link>
           </p>
-          <div className="mt-7 inline-flex items-center gap-2 rounded-full border border-white/15 bg-black/10 px-4 py-2 text-[8px] font-semibold uppercase tracking-[0.17em] text-white/60">
+          <div className="mt-7 inline-flex items-center gap-2 rounded-full border border-white/15 bg-black/10 px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.17em] text-white/60">
             Design <span className="text-[#D4AA6C]">·</span> Align
             <span className="text-[#D4AA6C]">·</span> Refine
             <span className="text-[#D4AA6C]">·</span> Elevate

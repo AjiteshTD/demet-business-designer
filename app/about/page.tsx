@@ -190,7 +190,9 @@ export default function AboutPage() {
       >
         <div className="mx-auto max-w-[1320px]">
           <div className="grid gap-8 border-b border-white/15 pb-9 lg:grid-cols-[1fr_0.75fr] lg:items-end">
+          
             <div>
+              
               <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#D4AA6C]">
                 How I work
               </p>
@@ -237,6 +239,7 @@ export default function AboutPage() {
       >
         <div className="mx-auto max-w-[1320px]">
           <div className="mb-9 flex flex-col justify-between gap-5 sm:mb-12 sm:flex-row sm:items-end">
+            
             <div>
               <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#9A713B]">
                 Different businesses. One thoughtful approach.
