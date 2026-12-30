@@ -67,8 +67,7 @@ export default function AboutPage() {
         <div className="mx-auto grid max-w-[1320px] items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20">
           <div className="relative z-10">
             <p className="flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.25em] text-[#9A713B]">
-              <span className="h-px w-9 bg-[#B78B50]" />
-              A little about me
+              <span className="h-px w-9 bg-[#B78B50]" />A little about me
             </p>
             <h1
               id="about-title"
@@ -90,10 +89,9 @@ export default function AboutPage() {
                 operations, transformation and organisational design.
               </p>
               <p>
-                Today, I bring that experience alongside founders and
-                leadership teams: to understand what is really happening,
-                find what is getting in the way and design a practical way
-                forward.
+                Today, I bring that experience alongside founders and leadership
+                teams: to understand what is really happening, find what is
+                getting in the way and design a practical way forward.
               </p>
             </div>
             <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -190,23 +188,25 @@ export default function AboutPage() {
       >
         <div className="mx-auto max-w-[1320px]">
           <div className="grid gap-8 border-b border-white/15 pb-9 lg:grid-cols-[1fr_0.75fr] lg:items-end">
-          
             <div>
-              
               <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#D4AA6C]">
                 How I work
               </p>
+
               <h2
                 id="approach-title"
-                className="mt-4 max-w-[800px] font-serif text-[clamp(38px,6vw,72px)] leading-[1.03] tracking-[-0.05em]"
+                className="mt-4 max-w-[760px] font-serif text-[clamp(38px,5.5vw,68px)] leading-[1.04] tracking-[-0.05em]"
               >
-                A thinking partner who stays for
-                <span className="block italic text-[#D4AA6C]">
-                  the doing.
+                <span className="block whitespace-nowrap">
+                  A thinking partner who
+                </span>
+
+                <span className="mt-2 block italic text-[#D4AA6C]">
+                  stays for the doing.
                 </span>
               </h2>
             </div>
-            <p className="max-w-[400px] text-sm leading-7 text-white/65">
+            <p className="max-w-[590px] text-sm leading-7 text-[white]/65">
               I look at the whole system. I don&apos;t hand you a report and
               disappear. We co-design the solution, then I can stay alongside
               you through implementation until the change works in practice.
@@ -239,7 +239,6 @@ export default function AboutPage() {
       >
         <div className="mx-auto max-w-[1320px]">
           <div className="mb-9 flex flex-col justify-between gap-5 sm:mb-12 sm:flex-row sm:items-end">
-            
             <div>
               <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#9A713B]">
                 Different businesses. One thoughtful approach.

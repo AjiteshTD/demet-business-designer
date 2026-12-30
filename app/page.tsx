@@ -198,7 +198,7 @@ export default function Home() {
                 />
               </div>
 
-              <div className="float-slow absolute bottom-7 left-0 max-w-[175px] rounded-2xl border border-white/10 bg-[#17130F] px-5 py-4 text-white shadow-xl sm:bottom-12 sm:left-[-18px] sm:max-w-[205px] sm:px-6 sm:py-5">
+              <div className="float-slow absolute bottom-7 left-0 max-w-[175px] rounded-2xl border border-white/10 bg-[#17130F] px-5 py-4 text-white shadow-xl sm:bottom-2 sm:left-[-18px] sm:max-w-[205px] sm:px-6 sm:py-5">
                 <span className="font-serif text-4xl leading-none text-[#D4AA6C] sm:text-5xl">
                   40
                 </span>
@@ -294,7 +294,7 @@ export default function Home() {
                   className="image-hover object-cover"
                 />
               </div>
-              <div className="absolute -bottom-5 right-4 max-w-[235px] rounded-2xl border border-white/10 bg-[#17130F] px-5 py-4 text-white shadow-xl sm:-right-5 sm:px-7 sm:py-6">
+              <div className="absolute -bottom-5 right-4 max-w-[335px] rounded-2xl border border-white/10 bg-[#17130F] px-5 py-4 text-white shadow-xl sm:-right-5 sm:px-7 sm:py-6">
                 <p className="font-serif text-2xl italic text-[#D4AA6C] sm:text-3xl">
                   See the whole picture.
                 </p>
@@ -430,7 +430,7 @@ export default function Home() {
                 <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#D4AA6C]">
                   Experience in action
                 </p>
-                <h2 className="mt-4 max-w-[780px] font-serif text-[clamp(40px,6vw,74px)] leading-[1.02] tracking-[-0.05em]">
+                <h2 className="mt-4 max-w-[980px] font-serif text-[clamp(40px,6vw,74px)] leading-[1.02] tracking-[-0.05em]">
                   The work is done when
                   <span className="block italic text-[#D4AA6C]">
                     the change works.
@@ -482,7 +482,7 @@ export default function Home() {
                 <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#9A713B]">
                   The DARE method™
                 </p>
-                <h2 className="mt-4 max-w-[700px] font-serif text-[clamp(40px,6vw,74px)] leading-[1.02] tracking-[-0.05em]">
+                <h2 className="mt-4 max-w-[1200px] font-serif text-[clamp(40px,6vw,74px)] leading-[1.02] tracking-[-0.05em]">
                   A clear path from
                   <span className="block italic text-[#B78B50]">
                     complexity to confidence.

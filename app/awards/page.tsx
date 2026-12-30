@@ -91,6 +91,7 @@ export default function AwardsPage() {
               </p>
 
               <div className="mt-10 flex flex-wrap items-center gap-5">
+                
                 <Link
                   href="/about"
                   className="group inline-flex items-center gap-3 rounded-full bg-[#292923] px-7 py-4 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#A66D50]"

@@ -144,18 +144,11 @@ export default function ServicesPage() {
 
               <div className="mt-9 flex flex-wrap items-center gap-5">
                 <Link
-                  href="#services"
+                  href="/contact"
                   className="group inline-flex items-center gap-4 rounded-full bg-[#17130F] py-2 pl-6 pr-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#B78B50] hover:text-[#17130F]"
                 >
-                  Explore the services
+                  Start a conversation
                   <Arrow />
-                </Link>
-
-                <Link
-                  href="mailto:demet@designerprograms.com.au"
-                  className="border-b border-[#17130F]/30 pb-2 text-xs transition-colors hover:border-[#B78B50] hover:text-[#9A713B]"
-                >
-                  Start a conversation ↗
                 </Link>
               </div>
 
@@ -184,7 +177,7 @@ export default function ServicesPage() {
               transition={{ duration: 1, ease: "easeOut" }}
               className="relative mx-auto w-full max-w-[650px] lg:ml-auto"
             >
-              <div className="absolute -right-3 -top-3 h-[85%] w-[85%] border border-[#B78B50]/50 sm:-right-5 sm:-top-5" />
+              <div className="absolute -right-3 -top-3 h-[85%] w-[85%] border border-[#B78B50]/50 sm:-right-5 sm:-top-5 rounded-xl" />
 
               <div className="relative h-[390px] overflow-hidden rounded-t-[48%] rounded-b-[2rem] sm:h-[540px] lg:h-[650px]">
                 <Image
