@@ -225,7 +225,7 @@ export default function ServicesPage() {
             className="mx-auto grid max-w-[1400px] gap-12 lg:grid-cols-[0.65fr_1.35fr] lg:gap-24"
           >
             <div>
-              <Eyebrow>A considered approach</Eyebrow>
+             <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[#A66D50]">A considered approach</span>
               <p className="mt-8 max-w-[280px] font-serif text-3xl italic leading-tight text-[#17130F]/65">
                 No templates. No unnecessary complexity.
               </p>
@@ -266,7 +266,7 @@ export default function ServicesPage() {
               className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end"
             >
               <div>
-                <Eyebrow>Explore the possibilities</Eyebrow>
+                <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[#A66D50]">Explore the possibilities</span>
                 <h2 className="mt-6 font-serif text-5xl tracking-[-0.05em] sm:text-6xl lg:text-7xl">
                   What we can do.
                 </h2>
@@ -341,7 +341,7 @@ export default function ServicesPage() {
                     transition={{ duration: 0.8, delay: 0.1 }}
                     className="relative z-10"
                   >
-                    <Eyebrow>Service {service.number}</Eyebrow>
+                    
 
                     <p className="mt-8 text-[10px] font-medium uppercase tracking-[0.2em] text-[#9A713B]">
                       {service.subtitle}
@@ -390,7 +390,7 @@ export default function ServicesPage() {
                       )}`}
                       className="group mt-9 inline-flex items-center gap-5 rounded-full bg-[#17130F] py-2 pl-6 pr-2 text-[9px] font-semibold uppercase tracking-[0.15em] text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#B78B50] hover:text-[#17130F]"
                     >
-                      Let's talk about this
+                      Let&apos;s talk about this
                       <Arrow />
                     </Link>
                   </motion.div>

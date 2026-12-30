@@ -1,138 +1,251 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import {
+  Award,
+  ArrowUpRight,
+  Sparkles,
+  Compass,
+  Users,
+  Lightbulb,
+  Sprout,
+  MoveRight,
+} from "lucide-react";
+
 import SiteCta from "@/app/components/site-cta";
 
 export const metadata: Metadata = {
   title: "Awards & Recognition | Demét Business Designer",
   description:
-    "Explore Demét's 2026 AusMumpreneur Bronze Award for Overcoming the Odds and the purpose behind Designer Programs.",
+    "Recognition is a moment to reflect, celebrate progress and keep moving forward.",
 };
 
 const reflections = [
   {
     number: "01",
-    title: "The recognition",
+    title: "Recognition",
     description:
-      "Designer Programs received the Bronze Award in the Overcoming the Odds category at the 2026 AusMumpreneur Awards.",
+      "A reminder that meaningful work makes a difference. This recognition celebrates the commitment, courage and determination behind the journey.",
+    icon: Award,
   },
   {
     number: "02",
-    title: "The experience behind it",
+    title: "Experience",
     description:
-      "Demét's work draws on experience across insurance, banking, taxation, manufacturing and health.",
+      "Every challenge brings a new perspective. Real experience creates the understanding needed to help people and businesses move forward.",
+    icon: Compass,
   },
   {
     number: "03",
-    title: "The work ahead",
+    title: "What's next",
     description:
-      "The focus remains on helping business owners make sense of complexity and find practical ways forward.",
+      "An award is not the destination. It is encouragement to keep learning, creating opportunities and making a positive impact.",
+    icon: Sprout,
+  },
+];
+
+const values = [
+  {
+    title: "People first",
+    description: "Building meaningful connections and supporting people.",
+    icon: Users,
+  },
+  {
+    title: "Fresh perspective",
+    description: "Looking beyond the obvious to find better possibilities.",
+    icon: Lightbulb,
+  },
+  {
+    title: "Purposeful progress",
+    description: "Turning ideas into action and creating lasting progress.",
+    icon: Sprout,
   },
 ];
 
 export default function AwardsPage() {
   return (
-    <main className="overflow-hidden bg-[#FFFDF8] text-[#17130F]">
-      <section
-        aria-labelledby="awards-title"
-        className="bg-[#F7F3EA] px-5 py-12 sm:px-10 sm:py-20 lg:px-16 lg:py-24"
-      >
-        <div className="mx-auto grid max-w-[1320px] items-center gap-10 lg:grid-cols-[1fr_0.9fr] lg:gap-16">
-          <div>
-            <p className="flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.25em] text-[#9A713B]">
-              <span className="h-px w-9 bg-[#B78B50]" />
-              2026 AusMumpreneur Awards
-            </p>
-            <h1
-              id="awards-title"
-              className="mt-6 max-w-[700px] font-serif text-[clamp(48px,7vw,86px)] leading-[0.96] tracking-[-0.06em]"
-            >
-              A moment of
-              <span className="mt-2 block italic text-[#B78B50]">
-                recognition.
-              </span>
-            </h1>
-            <p className="mt-6 font-serif text-2xl leading-snug sm:text-3xl">
-              Bronze · Overcoming the Odds
-            </p>
-            <p className="mt-4 max-w-[580px] text-sm leading-7 text-[#17130F]/70 sm:text-base sm:leading-8">
-              Designer Programs received the Bronze Award in the Overcoming
-              the Odds category at the 2026 AusMumpreneur Awards. It is a
-              meaningful milestone for Demét and the work of helping businesses
-              move forward through complexity.
-            </p>
-            <Link
-              href="/about"
-              className="mt-7 inline-flex items-center gap-2 rounded-full border border-[#17130F]/15 px-5 py-3 text-xs font-semibold transition-colors hover:border-[#B78B50] hover:bg-white"
-            >
-              Read Demét&apos;s story <span aria-hidden="true">↗</span>
-            </Link>
-          </div>
+    <main className="overflow-hidden bg-[#F7F5F0] text-[#292923]">
+      {/* HERO */}
+      <section className="relative px-6 pb-20 pt-28 md:px-10 md:pb-28 md:pt-36">
+        <div className="mx-auto max-w-7xl">
+          <div className="grid items-center gap-14 lg:grid-cols-[1fr_0.9fr] lg:gap-20">
+            <div>
+              <div className="mb-8 flex items-center gap-3">
+                <span className="h-px w-10 bg-[#A66D50]" />
+                <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[#8B705F]">
+                  2026 · A MOMENT TO CELEBRATE
+                </span>
+              </div>
 
-          <div className="relative mx-auto flex min-h-[350px] w-full max-w-[560px] items-center justify-center overflow-hidden rounded-[2.5rem] bg-[#E8DDC9] p-8 sm:min-h-[470px] sm:p-12">
-            <span
-              aria-hidden="true"
-              className="absolute -left-3 top-1 font-serif text-[clamp(120px,24vw,260px)] leading-none tracking-[-0.1em] text-[#17130F]/[0.04]"
-            >
-              26
-            </span>
-            <Image
-              src="https://designerprograms.com.au/wp-content/uploads/2026/09/37-removebg-preview.png"
-              alt="2026 AusMumpreneur Bronze Award for Overcoming the Odds"
-              width={500}
-              height={500}
-              priority
-              unoptimized
-              className="relative z-10 h-64 w-64 object-contain drop-shadow-[0_20px_28px_rgba(23,19,15,0.12)] sm:h-80 sm:w-80"
-            />
-            <span className="absolute bottom-5 left-1/2 z-20 -translate-x-1/2 whitespace-nowrap rounded-full bg-[#FFFDF8]/90 px-4 py-2 text-[8px] font-semibold uppercase tracking-[0.18em] text-[#6D512E]">
-              Bronze award · 2026
-            </span>
+              <h1 className="max-w-3xl font-serif text-5xl leading-[1.08] tracking-tight md:text-7xl">
+                A moment of
+                <span className="block italic text-[#A66D50]">
+                  recognition.
+                </span>
+              </h1>
+
+              <p className="mt-8 max-w-xl text-base leading-8 text-[#66645D] md:text-lg">
+                Some moments remind us why we started. This recognition is one
+                of them — a celebration of resilience, purpose and the people
+                who make the journey meaningful.
+              </p>
+
+              <div className="mt-10 flex flex-wrap items-center gap-5">
+                <Link
+                  href="/about"
+                  className="group inline-flex items-center gap-3 rounded-full bg-[#292923] px-7 py-4 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#A66D50]"
+                >
+                  Discover our story
+                  <ArrowUpRight
+                    size={17}
+                    className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+                  />
+                </Link>
+
+                <span className="text-sm text-[#77736B]">
+                  Bronze · Overcoming the Odds
+                </span>
+              </div>
+            </div>
+
+            <div className="relative mx-auto w-full max-w-[540px]">
+              <div className="absolute -right-5 -top-5 h-40 w-40 rounded-full bg-[#E8DED1] blur-2xl" />
+
+              <div className="relative overflow-hidden rounded-[28px] bg-[#EAE5DC] p-5 md:p-9">
+                <div className="absolute left-8 top-8 z-10">
+                  <span className="rounded-full border border-[#C9B9A8] bg-[#F7F5F0]/80 px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#76614F] backdrop-blur-sm">
+                    A proud moment
+                  </span>
+                </div>
+
+                <div className="relative flex min-h-[360px] items-center justify-center md:min-h-[470px]">
+                  <Image
+                    src="https://designerprograms.com.au/wp-content/uploads/2026/09/37-removebg-preview.png"
+                    alt="Demét Business Designer award recognition"
+                    fill
+                    priority
+                    unoptimized
+                    className="object-contain p-8"
+                    sizes="(max-width: 768px) 100vw, 540px"
+                  />
+                </div>
+              </div>
+
+              <div className="absolute -bottom-6 -left-5 hidden rounded-2xl border border-[#E6DED3] bg-[#F7F5F0] px-6 py-5 shadow-lg md:block">
+                <p className="font-serif text-3xl text-[#A66D50]">Bronze</p>
+                <p className="mt-1 text-xs uppercase tracking-widest text-[#77736B]">
+                  Overcoming the Odds
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      <section
-        aria-labelledby="meaning-title"
-        className="px-5 py-16 sm:px-10 sm:py-24 lg:px-16 lg:py-28"
-      >
-        <div className="mx-auto grid max-w-[1320px] gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
-          <div className="lg:sticky lg:top-32 lg:self-start">
-            <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#9A713B]">
-              What it means
-            </p>
-            <h2
-              id="meaning-title"
-              className="mt-4 max-w-[520px] font-serif text-[clamp(38px,5.5vw,68px)] leading-[1.04] tracking-[-0.05em]"
-            >
-              The award is a moment.
-              <span className="mt-2 block italic text-[#B78B50]">
-                The purpose continues.
+      {/* INTRODUCTION */}
+      <section className="border-y border-[#E7E1D8] bg-[#F0EDE6] px-6 py-20 md:px-10 md:py-28">
+        <div className="mx-auto max-w-7xl">
+          <div className="grid gap-10 lg:grid-cols-[1fr_1.2fr] lg:items-end lg:gap-16">
+            <div>
+              <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[#A66D50]">
+                Beyond the award
               </span>
+
+              <h2 className="mt-6 font-serif text-4xl leading-[1.15] tracking-tight md:text-5xl">
+                <span className="block whitespace-nowrap">
+                  The award is a moment.
+                </span>
+                <span className="block whitespace-nowrap italic text-[#A66D50]">
+                  The purpose continues.
+                </span>
+              </h2>
+            </div>
+
+            <div className="flex flex-col justify-end">
+              <p className="max-w-2xl text-base leading-8 text-[#66645D] md:text-lg">
+                Recognition gives us a chance to pause and appreciate how far we
+                have come. But the real value lies in what we do next — the
+                ideas we bring to life, the people we support and the difference
+                we continue to make.
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-16 grid gap-6 md:grid-cols-3">
+            {reflections.map((item) => {
+              const Icon = item.icon;
+
+              return (
+                <article
+                  key={item.number}
+                  className="group rounded-2xl border border-[#E0D9CE] bg-[#F7F5F0] p-7 transition-all duration-300 hover:-translate-y-2 hover:border-[#C7A58F] hover:shadow-xl md:p-9"
+                >
+                  <div className="flex items-center justify-between">
+                    <span className="text-sm font-medium text-[#A66D50]">
+                      {item.number}
+                    </span>
+                    <Icon
+                      size={25}
+                      strokeWidth={1.4}
+                      className="text-[#A66D50] transition-transform duration-300 group-hover:scale-110"
+                    />
+                  </div>
+
+                  <h3 className="mt-12 font-serif text-2xl">{item.title}</h3>
+
+                  <p className="mt-4 text-sm leading-7 text-[#77736B]">
+                    {item.description}
+                  </p>
+
+                  <div className="mt-8 h-px w-full bg-[#E5DED4] transition-all duration-300 group-hover:bg-[#A66D50]" />
+                </article>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* VALUES */}
+      <section className="px-6 py-20 md:px-10 md:py-28">
+        <div className="mx-auto max-w-7xl">
+          <div className="mx-auto max-w-2xl text-center">
+            <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[#A66D50]">
+              What matters most
+            </span>
+
+            <h2 className="mt-6 font-serif text-4xl leading-tight md:text-5xl">
+              Recognition is built on
+              <span className="italic text-[#A66D50]"> meaningful work.</span>
             </h2>
-            <p className="mt-5 max-w-[440px] text-sm leading-7 text-[#17130F]/65">
-              Recognition is worth celebrating. What matters most is the
-              thoughtful, practical work that happens with each business.
+
+            <p className="mt-6 text-base leading-8 text-[#77736B]">
+              The principles behind every step forward continue to shape the
+              work we do.
             </p>
           </div>
 
-          <div className="divide-y divide-[#17130F]/10 border-y border-[#17130F]/10">
-            {reflections.map((reflection) => (
-              <article
-                key={reflection.number}
-                className="grid gap-3 py-6 sm:grid-cols-[64px_0.75fr_1.25fr] sm:items-start sm:gap-5 sm:py-8"
-              >
-                <span className="font-serif text-sm italic text-[#9A713B]">
-                  {reflection.number}
-                </span>
-                <h3 className="font-serif text-2xl leading-tight">
-                  {reflection.title}
-                </h3>
-                <p className="text-sm leading-7 text-[#17130F]/65">
-                  {reflection.description}
-                </p>
-              </article>
-            ))}
+          <div className="mt-16 grid gap-12 md:grid-cols-3">
+            {values.map((item, index) => {
+              const Icon = item.icon;
+
+              return (
+                <div key={item.title} className="relative">
+                  <span className="font-serif text-5xl text-[#E0D7CB]">
+                    0{index + 1}
+                  </span>
+
+                  <div className="mt-5 flex h-12 w-12 items-center justify-center rounded-full bg-[#EAE2D7] text-[#A66D50]">
+                    <Icon size={22} strokeWidth={1.5} />
+                  </div>
+
+                  <h3 className="mt-6 font-serif text-2xl">{item.title}</h3>
+
+                  <p className="mt-3 max-w-sm text-sm leading-7 text-[#77736B]">
+                    {item.description}
+                  </p>
+                </div>
+              );
+            })}
           </div>
         </div>
       </section>

@@ -17,7 +17,6 @@ export default function ContactPage() {
         <div className="mx-auto grid max-w-[1320px] items-start gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
           <div className="lg:sticky lg:top-32">
             <p className="flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.25em] text-[#9A713B]">
-              <span className="h-px w-9 bg-[#B78B50]" />
               Contact
             </p>
             <h1
