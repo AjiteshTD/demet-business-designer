@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
@@ -18,6 +19,9 @@ export const metadata: Metadata = {
   title: "Demét | Business Designer",
   description:
     "Business clarity, built with heart. Demét partners with founders and leadership teams to turn business complexity into practical, lasting change.",
+  icons: {
+    icon: "/favicon.webp?v=2",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

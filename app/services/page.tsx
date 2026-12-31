@@ -334,7 +334,6 @@ export default function ServicesPage() {
                     transition={{ duration: 0.8, delay: 0.1 }}
                     className="relative z-10"
                   >
-                    
 
                     <p className="mt-8 text-[10px] font-medium uppercase tracking-[0.2em] text-[#9A713B]">
                       {service.subtitle}
