@@ -43,7 +43,7 @@ export default function SiteCta() {
             with what feels complicated and find a practical next step.
           </p>
           <Link
-            href="mailto:demet@designerprograms.com.au"
+            href="/contact"
             className="group mt-8 inline-flex items-center gap-4 rounded-full bg-[#D4AA6C] py-2 pl-6 pr-2 text-xs font-semibold text-[#17130F] shadow-lg shadow-black/20 transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-xl"
           >
             Start a conversation

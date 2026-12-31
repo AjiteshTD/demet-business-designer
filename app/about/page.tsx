@@ -96,7 +96,7 @@ export default function AboutPage() {
             </div>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <Link
-                href="mailto:demet@designerprograms.com.au"
+                href="/contact"
                 className="group inline-flex items-center gap-4 rounded-full bg-[#17130F] py-2 pl-6 pr-2 text-xs font-semibold text-white shadow-lg shadow-[#17130F]/10 transition-all duration-300 hover:-translate-y-1 hover:bg-[#B78B50] hover:text-[#17130F] hover:shadow-xl"
               >
                 Let&apos;s have a conversation
@@ -107,18 +107,7 @@ export default function AboutPage() {
                   ↗
                 </span>
               </Link>
-              <Link
-                href="/#dare-method"
-                className="group inline-flex items-center gap-3 rounded-full bg-white/70 px-4 py-3 text-xs font-semibold transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-md"
-              >
-                Explore the DARE method
-                <span
-                  aria-hidden="true"
-                  className="text-sm text-[#9A713B] transition-transform duration-300 group-hover:translate-x-1"
-                >
-                  ↗
-                </span>
-              </Link>
+             
             </div>
           </div>
 
